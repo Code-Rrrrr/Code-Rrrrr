@@ -14,7 +14,7 @@ Final-Year B.Tech CSE • Building clean, scalable, offline-first mobile applica
 ## About Me
 I am a Mobile Developer and final-year B.Tech Computer Science undergrad focused on building reliable, user-centric mobile applications. I specialize in native Android development with **Kotlin** (**MVVM**, **Room**, **Retrofit**, **Coroutines**) and cross-platform apps with **Flutter** (**BLoC**, **Provider**, **Repository Pattern**).
 
-* **Previously:** Software Developer Intern at **Arutis Technologies**, where I architected and built the core Flutter client for **Hamstr** from scratch—shipping **70+ responsive screens** and integrating **30+ REST APIs**.
+* **Previously:** Software Developer Intern at **Arutis Technologies**, where I architected and built the core Flutter client for **Hamstr** from scratch, shipping **70+ responsive screens** and integrating **30+ REST APIs**.
 * **Engineering Focus:** Clean architecture, offline-first data synchronization, API caching, and core problem-solving (**200+ DSA problems** solved).
 * **Beyond Code:** Exploring mathematics, reading fiction, and building systems from first principles.
 
